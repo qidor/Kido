@@ -1,0 +1,6 @@
+# LinuxDo.lsr — L站 (linux.do) 分流规则
+# 用法：Loon → 规则 → 右上角 + → 添加远程规则
+# 链接填 https://raw.githubusercontent.com/qidor/Kido/main/LinuxDo.lsr，策略选 DIRECT
+# linux.do 会封数据中心 IP，所以必须直连，不能走代理节点
+DOMAIN-SUFFIX,linux.do
+DOMAIN-SUFFIX,linuxdo.org
