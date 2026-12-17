@@ -1,0 +1,15 @@
+# Emby 直连规则集（Loon 远程规则，导入时策略选 DIRECT）
+# 维护：新服域名带 emby/emos 的不用加，关键词已覆盖；不带关键词的在下面逐条加
+DOMAIN-KEYWORD,emby
+DOMAIN-KEYWORD,emos
+DOMAIN-SUFFIX,ccemby.eu.org
+DOMAIN,mureforge.com
+DOMAIN,www.yuntv.de
+DOMAIN,play.eoos.top
+DOMAIN,live.chapanda.sbs
+DOMAIN,xn--inrt1kowsjwjkrdbt8b.ibukifuko.tech
+DOMAIN,cdn.muremastered.com
+DOMAIN,thxnk.cc
+DOMAIN,hk2.dylan.xin
+DOMAIN,cf.sfcj.org
+DOMAIN,cdn.aetrix.love
