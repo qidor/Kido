@@ -9,8 +9,8 @@ const main = (config) => {
     type: "http",
     behavior: "classical",
     format: "yaml",
-    url: "https://raw.githubusercontent.com/qidor/Kido/main/EmbyDirect-v2.yaml",
-    path: "./ruleset/EmbyDirect-v2.yaml",
+    url: "https://raw.githubusercontent.com/qidor/Kido/main/EmbyDirect.yaml",
+    path: "./ruleset/EmbyDirect-v3.yaml",
     interval: 3600,
   };
   config.rules = ["RULE-SET,EmbyDirect,DIRECT", ...(config.rules || [])];
