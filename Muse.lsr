@@ -1,0 +1,9 @@
+# Muse 规则集（Loon 远程规则，导入时策略选「美国自动策略」）
+# 2026-12-29 生成：muse.ai 本地规则已加，此文件为完整版备份/多设备共用
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,whatsapp.net
