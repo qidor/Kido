@@ -17,9 +17,13 @@ function replay(req) {
 (async () => {
   let list = [];
   try { list = JSON.parse($persistentStore.read(KEY) || "[]"); } catch (e) { list = []; }
-  // 优先重放最像「领取」的请求，其余活动类请求也一并试
-  const targets = list.filter((x) => /receive|draw|grab|领|coupon/i.test(x.url + " " + x.body));
-  const queue = targets.length ? targets : list;
+  // 只抢满230的券（减20优先、减10其次），不抢满300/满398
+  const all = list.filter((x) => /receive|draw|grab|领|coupon/i.test(x.url + " " + x.body));
+  const is230 = (x) => /230/.test(x.url + " " + x.body);
+  const isBig = (x) => /300|398/.test(x.url + " " + x.body);
+  let queue = all.filter((x) => is230(x) && !isBig(x));
+  // 抓包里没带金额数字时（只有券ID），退回全部领券请求，但仍排除明确带300/398的
+  if (!queue.length) queue = all.filter((x) => !isBig(x));
   if (!queue.length) {
     $notification.post("易捷加油抢券", "没有抓包记录", "先开着 Loon 打开易捷加油领券页点一次立即领，完成抓包");
     $done();

@@ -1,5 +1,5 @@
 #!name=易捷加油周五抢券
-#!desc=抓包记录易捷加油领券请求，周五10:00自动重放抢满230减20等汽油券。首次使用需开着Loon打开领券页点一次立即领完成抓包。
+#!desc=抓包记录易捷加油领券请求，周五10:00自动重放，只抢满230的汽油券（减20/减10），不抢满300/398。首次使用需开着Loon打开领券页点一次立即领完成抓包。
 #!author=Kido
 #!icon=https://raw.githubusercontent.com/qidor/Kido/main/YijieCoupon.plugin
 
