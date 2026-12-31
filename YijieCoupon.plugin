@@ -1,0 +1,11 @@
+#!name=易捷加油周五抢券
+#!desc=抓包记录易捷加油领券请求，周五10:00自动重放抢满230减20等汽油券。首次使用需开着Loon打开领券页点一次立即领完成抓包。
+#!author=Kido
+#!icon=https://raw.githubusercontent.com/qidor/Kido/main/YijieCoupon.plugin
+
+[Script]
+http-request ^https:\/\/[^\/]*(sinopec|sinopecsales)\.com\/ script-path=https://raw.githubusercontent.com/qidor/Kido/main/YijieCouponCapture.js, requires-body=true, timeout=10, tag=易捷领券抓包, enable=true
+cron "50 59 9 * * 5" script-path=https://raw.githubusercontent.com/qidor/Kido/main/YijieCouponGrab.js, timeout=120, tag=易捷周五抢券, enable=true
+
+[Mitm]
+hostname = *.sinopec.com, *.sinopecsales.com
