@@ -1,0 +1,3 @@
+# Emby 代理规则集（Clash/FlClash rule-provider，classical，策略选代理组）
+payload:
+  - 'DOMAIN,lite.cn2gias.uk'
