@@ -18,7 +18,7 @@ function replay(req) {
   let list = [];
   try { list = JSON.parse($persistentStore.read(KEY) || "[]"); } catch (e) { list = []; }
   // 只抢满230的券（减20优先、减10其次），不抢满300/满398
-  const all = list.filter((x) => /receive|draw|grab|领|coupon/i.test(x.url + " " + x.body));
+  const all = list.filter((x) => !/query|list|page|dict|couponurl|findgetcouponswt|classify/i.test(x.url) && /togetcoupon|receive|draw|grab|领券/i.test(x.url + " " + x.body));
   const is230 = (x) => /230/.test(x.url + " " + x.body);
   const isBig = (x) => /300|398/.test(x.url + " " + x.body);
   let queue = all.filter((x) => is230(x) && !isBig(x));

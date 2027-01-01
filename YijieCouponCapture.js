@@ -4,7 +4,8 @@ try {
   const url = $request.url || "";
   const method = ($request.method || "GET").toUpperCase();
   const body = $request.body || "";
-  const hit = /coupon|activity|receive|draw|grab|权益|领券|福利|rights|benefit/i.test(url + " " + body);
+  const isQuery = /query|list|page|dict|couponurl|findgetcouponswt|classify/i.test(url);
+  const hit = !isQuery && /togetcoupon|receive|draw|grab|领券/i.test(url + " " + body);
   if (hit && method !== "GET") {
     let list = [];
     try { list = JSON.parse($persistentStore.read(KEY) || "[]"); } catch (e) { list = []; }
