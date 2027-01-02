@@ -1,3 +1,4 @@
 # Emby 代理规则集（Loon 远程规则，导入时策略选代理组，不要选 DIRECT）
 # 禁止大陆直连的服放这里
 DOMAIN,lite.cn2gias.uk
+DOMAIN-SUFFIX,772111.xyz
